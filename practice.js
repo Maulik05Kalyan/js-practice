@@ -1,0 +1,1 @@
+console.log("Tum sala gareeb log humari jutti ke neeche hi rahega")
